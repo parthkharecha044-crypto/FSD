@@ -1,0 +1,21 @@
+<!--calling function from a function (callback)-->
+<html>
+
+<head>
+    <script>
+        function info(fname, lname) {
+            var full = fname + " " + lname
+            return full
+        }
+        function hello() {
+            var result = info("abc", "pqr")
+            document.write("welcome" + result)
+        }
+    </script>
+</head>
+
+<body>
+    <button onclick="hello()">click</button>
+</body>
+
+</html>
